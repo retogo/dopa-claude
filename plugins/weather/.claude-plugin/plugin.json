@@ -1,0 +1,10 @@
+{
+  "name": "weather",
+  "version": "0.1.0",
+  "description": "Weather in the terminal, drawn behind the text over the whole window: sun, clouds, snow with a snowman, a blizzard, rain, thunder, a storm, hail, wind, fog and a rainbow. The sky follows the time of day, and what falls can pile at the window's foot",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "retogo"
+  }
+}

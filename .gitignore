@@ -1,0 +1,9 @@
+# Laid by Claude Code each time it loads the mod
+.claude-plugin/types/
+
+__pycache__/
+.DS_Store
+
+# Personal Claude Code settings and instructions
+.claude/settings.local.json
+CLAUDE.local.md

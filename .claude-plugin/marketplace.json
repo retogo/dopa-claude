@@ -1,0 +1,6 @@
+{
+  "name": "dopa-claude",
+  "description": "dopa: Claude Code をとにかく派手にする mod 集。",
+  "owner": { "name": "retogo" },
+  "plugins": [{ "name": "weather", "source": "./plugins/weather" }]
+}
